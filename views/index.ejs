@@ -1,4 +1,16 @@
 <%- include('partials/cabecera') %>
 <h1><%= titulo %></h1>
 <p>Bienvenido a mi pagina</p>
+
+<ul class="list-group">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Juegos totales: <%= totalJuegos %>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Juegos totales Switch: <%= totalJuegosSwitch %>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Plataformas totales: <%= totalPlataformas %>
+        </li>
+    </ul>
 <%- include('partials/pie') %>

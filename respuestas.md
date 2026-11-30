@@ -1,0 +1,2 @@
+## 5. Cambia temporalmente el tercer parámetro de mongoose.model a 'juego' (en singular) y recarga /juegos. Explica en el PDF qué pasa y por qué. Después déjalo como estaba.
+No encuentra juegos disponibles porque hemos cambiado el nombre de la colección. Está intentando buscar en gamezone/juego dentro de la base de datos de mongo, cuando la colección es gamezone/juegos
