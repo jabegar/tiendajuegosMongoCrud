@@ -8,21 +8,21 @@
     </div>
   <% } %>
 
-  <form action="/juegos/crear" method="POST">
+  <form action="/juegos" method="POST">
     <div class="mb-3">
       <label for="titulo" class="form-label">Título</label>
-      <input type="text" class="form-control" id="titulo" name="titulo" required>
+      <input type="text" class="form-control" id="titulo" name="titulo" <% if (typeof datos !== 'undefined' && datos) { %> value=<%= datos.nombre %>   <% } %> required>
     </div>
 
     <div class="mb-3">
       <label for="plataforma" class="form-label">Plataforma</label>
-      <input type="text" class="form-control" id="plataforma" name="plataforma" required>
+      <input type="text" class="form-control" id="plataforma" name="plataforma"  <% if (typeof datos !== 'undefined' && datos) { %> value=<%= datos.plataforma %> <% } %> required>
     </div>
 
     <div class="mb-3">
       <label for="precio" class="form-label">Precio</label>
       <input type="number" class="form-control" id="precio" name="precio"
-             step="0.01" min="0" required>
+             step="0.01" min="0"  <% if (typeof datos !== 'undefined' && datos) { %> value=<%= datos.precio %> <% } %>required>
     </div>
 
     <button type="submit" class="btn btn-primary">Añadir juego</button>

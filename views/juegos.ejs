@@ -10,6 +10,7 @@
         <th scope="col">Titulo</th>
         <th scope="col">Plataforma</th>
         <th scope="col">Precio</th>
+        <th scope="col"></th>
         </tr>
     </thead>
     <tbody>
@@ -18,9 +19,11 @@
                 <td><%= j.titulo %></td>
                 <td><%= j.plataforma %></td>
                 <td><%= j.precio %></td>
+                <td><a href="/juegos/<%= j.id %>" class="btn btn-warning btn-sm">Ver</a></td>
             </tr>
         <% }) %>
     </tbody>
 </table>
 <% } %>
+<a href="/juegos/crear" class="btn btn-success">Nuevo juego</a>
 <%- include('partials/pie') %>
