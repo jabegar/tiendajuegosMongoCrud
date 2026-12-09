@@ -6,12 +6,8 @@ const juegoSchema = new mongoose.Schema({
     precio: {
         type: Number, 
         required: true, 
-        validate: {
-            validator: function(valor) {
-                return valor > 0;
-            },
-            message: 'El número debe ser mayor que 0.'
-    }}
+        min: 0,
+    }
 })
 
 const Juego = mongoose.model('Juego', juegoSchema, 'juegos')
